@@ -184615,11 +184615,27 @@
       "tags": [
         "social-token"
       ]
+    },
+    {
+      "chainId": 101,
+      "address": "2Xc3C1K4fomzCR7JHbtyWtzdLXPhxqrjSAKjwxXLaCdC",
+      "symbol": "LVTN",
+      "name": "Leviathan",
+      "decimals": 9,
+      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/2Xc3C1K4fomzCR7JHbtyWtzdLXPhxqrjSAKjwxXLaCdC/logo.png",
+      "tags": [
+        "utility-token",
+        "governance"
+      ],
+      "extensions": {
+        "website": "https://lvtn.metanoiaunlimited.com",
+        "description": "Leviathan ($LVTN) \u2014 governance and utility token of the Leviathan-HiveMind AI agent network on Solana. Tier-gated feature access (Pleb 0.1 / Stacker 1 / Whale 10 / Hodler 100 / Sovereign 1000), DAO governance, pro-rata revenue share. Fixed 26,000,000 supply, no inflation. Buyback-and-burn captures network value."
+      }
     }
   ],
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 3
+    "patch": 4
   }
 }
